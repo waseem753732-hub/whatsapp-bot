@@ -1,4 +1,3 @@
-Got it 👍 Here’s the full code. Copy and paste this into `main.py` on GitHub:
 
 import os
 import telebot
